@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phòng thí nghiệm hiệu ứng ảnh – CSS3 Filter</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="phong-thi-nghiem">
+    <input type="radio" class="nut-chon" name="hieu-ung" id="r-gray" checked>
+    <input type="radio" class="nut-chon" name="hieu-ung" id="r-xray">
+    <input type="radio" class="nut-chon" name="hieu-ung" id="r-invert">
+    <input type="radio" class="nut-chon" name="hieu-ung" id="r-fliph">
+    <input type="radio" class="nut-chon" name="hieu-ung" id="r-flipv">
+    <input type="radio" class="nut-chon" name="hieu-ung" id="r-glow">
+    <input type="radio" class="nut-chon" name="hieu-ung" id="r-shadow">
+    <input type="radio" class="nut-chon" name="hieu-ung" id="r-boldshadow">
+    <input type="radio" class="nut-chon" name="hieu-ung" id="r-dropshadow">
+    <input type="radio" class="nut-chon" name="hieu-ung" id="r-blur">
+    <input type="radio" class="nut-chon" name="hieu-ung" id="r-wave">
+    <input type="radio" class="nut-chon" name="hieu-ung" id="r-mask">
+    <input type="radio" class="nut-chon" name="hieu-ung" id="r-alpha">
+
+    <div class="san-dien">
+      <section class="khung-anh">
+        <img class="anh" src="images/hoahong.gif" alt="Hoa hồng">
+        <p class="tieu-de-nghe">Special For You</p>
+      </section>
+
+      <div class="thanh-nut">
+        <label for="r-gray">Gray</label>
+        <label for="r-xray">Xray</label>
+        <label for="r-invert">Invert</label>
+        <label for="r-fliph">FlipH</label>
+        <label for="r-flipv">FlipV</label>
+        <label for="r-glow">Glow</label>
+        <label for="r-shadow">Shadow</label>
+        <label for="r-boldshadow">Bold Shadow</label>
+        <label for="r-dropshadow">DropShadow</label>
+        <label for="r-blur">Blur</label>
+        <label for="r-wave">Wave</label>
+        <label for="r-mask">Mask</label>
+        <label for="r-alpha">Alpha</label>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bộ lọc SVG tạo hiệu ứng gợn sóng cho Wave -->
+  <svg class="dinh-nghia" width="0" height="0" aria-hidden="true">
+    <filter id="song">
+      <feTurbulence type="turbulence" baseFrequency="0.012 0.045" numOctaves="2" seed="4" result="nhieu"></feTurbulence>
+      <feDisplacementMap in="SourceGraphic" in2="nhieu" scale="16" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap>
+    </filter>
+  </svg>
+</body>
+</html>
